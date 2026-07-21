@@ -1,14 +1,8 @@
 Hello Git！
 
-# GitHub 学习
+Git 学习
 
-这是我的第一个 Git 仓库。
+我是 Wenjie  今天学习 Branch
 
-今天我学会了：
-
--Git init
--Git status
--Git add
--Git commit
-
+这是 dv 分支的第一次修改。
 
